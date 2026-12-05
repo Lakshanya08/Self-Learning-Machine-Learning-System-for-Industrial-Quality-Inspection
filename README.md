@@ -3,14 +3,11 @@
 A multi-modal inspection system that detects product defects on a production line and keeps improving itself from operator-verified data, so factories do not have to retrain it from scratch every time products or defects change.
 
 ## Project Team Members
-Ms. LAKSHANYA. N
-Reg No: 212224230136
+Ms. LAKSHANYA. N (212224230136)
 
-Ms. ABISHA LINU. L
-Reg No: 212224040011
+Ms. ABISHA LINU. L (212224040011)
 
-Ms. PARVEEN SULTHANA. J
-Reg No: 212224040233
+Ms. PARVEEN SULTHANA. J (212224040233)
 
 ## About
 
