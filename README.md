@@ -243,10 +243,11 @@ https://industrial-quality-inspection-bbp9gceam-parveensulthanaj.vercel.app/
 [15] Render, "Render documentation." [Online]. Available: https://render.com/docs
 
 ## Author
-Parveen Sulthana J
+Ms. LAKSHANYA. N (212224230136 )
 
-B.E. Computer Science and Engineering
-Saveetha Engineering College
+Ms. ABISHA LINU. L  (212224040011)
+
+Ms. PARVEEN SULTHANA. J (212224040233)
 
 ## License
 This project is licensed under the MIT License. See the LICENSE file for details.
